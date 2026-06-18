@@ -1,0 +1,793 @@
+============================================================
+  LANDGUARD AI — RAPPORT XAI (Explicabilité)
+  Généré le : 2026-06-18 13:58:53
+============================================================
+
+Dossiers suspects (réseau neuronal) : 17
+Requêtes à risque élevé (ProbLog)   : 11
+
+DÉCISIONS ET JUSTIFICATIONS
+────────────────────────────────────────
+
+  DOSSIER #16 — SPECULATEUR
+    Justification neuronale : confiance 78.00%
+    Confirmation ProbLog : speculateur(marie) (P=0.70)
+    Confirmation ProbLog : speculateur(laurent) (P=0.70)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : ÉLEVÉ
+
+  DOSSIER #17 — SPECULATEUR
+    Justification neuronale : confiance 78.00%
+    Confirmation ProbLog : speculateur(marie) (P=0.70)
+    Confirmation ProbLog : speculateur(laurent) (P=0.70)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : ÉLEVÉ
+
+  DOSSIER #18 — SPECULATEUR
+    Justification neuronale : confiance 78.00%
+    Confirmation ProbLog : speculateur(marie) (P=0.70)
+    Confirmation ProbLog : speculateur(laurent) (P=0.70)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : ÉLEVÉ
+
+  DOSSIER #19 — SPECULATEUR
+    Justification neuronale : confiance 78.00%
+    Confirmation ProbLog : speculateur(marie) (P=0.70)
+    Confirmation ProbLog : speculateur(laurent) (P=0.70)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : ÉLEVÉ
+
+  DOSSIER #20 — SPECULATEUR
+    Justification neuronale : confiance 78.00%
+    Confirmation ProbLog : speculateur(marie) (P=0.70)
+    Confirmation ProbLog : speculateur(laurent) (P=0.70)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : ÉLEVÉ
+
+  DOSSIER #21 — ACCAPAREMENT/COMPLEXE
+    Justification neuronale : confiance 82.00%
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #22 — ACCAPAREMENT/COMPLEXE
+    Justification neuronale : confiance 82.00%
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #23 — ACCAPAREMENT/COMPLEXE
+    Justification neuronale : confiance 82.00%
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #24 — ACCAPAREMENT/COMPLEXE
+    Justification neuronale : confiance 82.00%
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #25 — ACCAPAREMENT/COMPLEXE
+    Justification neuronale : confiance 82.00%
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #31 — FRAUDE
+    Justification neuronale : confiance 92.00%
+    Confirmation ProbLog : fraude_composite_prob(abdou) (P=0.90)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #32 — FRAUDE
+    Justification neuronale : confiance 92.00%
+    Confirmation ProbLog : fraude_composite_prob(abdou) (P=0.90)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #33 — FRAUDE
+    Justification neuronale : confiance 92.00%
+    Confirmation ProbLog : fraude_composite_prob(abdou) (P=0.90)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #34 — FRAUDE
+    Justification neuronale : confiance 92.00%
+    Confirmation ProbLog : fraude_composite_prob(abdou) (P=0.90)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #35 — FRAUDE
+    Justification neuronale : confiance 92.00%
+    Confirmation ProbLog : fraude_composite_prob(abdou) (P=0.90)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #49 — FRAUDE
+    Justification neuronale : confiance 92.00%
+    Confirmation ProbLog : fraude_composite_prob(abdou) (P=0.90)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+
+  DOSSIER #50 — FRAUDE
+    Justification neuronale : confiance 92.00%
+    Confirmation ProbLog : fraude_composite_prob(abdou) (P=0.90)
+    Alerte symbolique : [A1-accapareur_urbain] Accaparement urbain : possession de 4 parcelles urbaines ou plus
+    Alerte symbolique : [A2-multiproprietaire_urbain] Multipropriété urbaine significative : seuil d alerte atteint (3+)
+    Alerte symbolique : [A4-contrainte_ci2] VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B1-revente_rapide] Revente rapide détectée : délai de revente anormalement court
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B2-plus_value_anormale] Plus-value anormale relevée : écart de prix suspect entre achat et revente
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [B3-speculateur] Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C1-conflit_interet] Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C2-auto_attribution] VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+    Alerte symbolique : [C3-conflit_familial] Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D1-pretenom_telephone] Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D2-pretenom_adresse] Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D3-pretenom_iban] Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D4-reseau_circulaire] Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+    Alerte symbolique : [D5-fraude_composite] Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Alerte symbolique : [SYN-suspect] ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+    Niveau de risque global : CRITIQUE
+

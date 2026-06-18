@@ -1,0 +1,16 @@
+Rapport d'inférence ProbLog — LandGuard AI
+=============================================
+
+accapareur_urbain(abdou) : 0.650000  →  ÉLEVÉ
+conflit_indirect(nicolas,amandine) : 0.000000  →  FAIBLE
+conflit_interet_prob(laurent) : 0.600000  →  ÉLEVÉ
+conflit_interet_prob(marie) : 0.600000  →  ÉLEVÉ
+fraude_composite_prob(abdou) : 0.900000  →  CRITIQUE
+prete_nom(abdou,sara) : 0.800000  →  CRITIQUE
+prete_nom(amandine,abdou) : 0.000000  →  FAIBLE
+prete_nom_adresse(abdou,sara) : 0.700000  →  ÉLEVÉ
+prete_nom_adresse(amandine,olivier) : 0.700000  →  ÉLEVÉ
+prete_nom_confirme(abdou,sara) : 0.850000  →  CRITIQUE
+reseau_circulaire_prob(abdou,sara,olivier) : 0.750000  →  ÉLEVÉ
+speculateur(laurent) : 0.700000  →  ÉLEVÉ
+speculateur(marie) : 0.700000  →  ÉLEVÉ

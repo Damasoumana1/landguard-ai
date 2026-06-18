@@ -1,0 +1,7 @@
+torch>=2.0
+deepproblog>=0.1
+problog>=2.0
+pandas>=2.2,<3
+numpy>=1.26,<2
+pytest>=8.0
+streamlit>=1.36

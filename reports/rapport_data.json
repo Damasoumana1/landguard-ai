@@ -1,0 +1,583 @@
+{
+    "metadata": {
+        "timestamp": "2026-06-18 13:58:53",
+        "system": "LandGuard AI",
+        "version": "1.0-Master"
+    },
+    "analysis": {
+        "neural": [
+            {
+                "id": 1,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 2,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 3,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 4,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 5,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 6,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 7,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 8,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 9,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 10,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 11,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 12,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 13,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 14,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 15,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 16,
+                "label_reel": "SPECULATEUR",
+                "pred_classe": "SPECULATEUR",
+                "confiance": 0.78,
+                "risque": "ÉLEVÉ"
+            },
+            {
+                "id": 17,
+                "label_reel": "SPECULATEUR",
+                "pred_classe": "SPECULATEUR",
+                "confiance": 0.78,
+                "risque": "ÉLEVÉ"
+            },
+            {
+                "id": 18,
+                "label_reel": "SPECULATEUR",
+                "pred_classe": "SPECULATEUR",
+                "confiance": 0.78,
+                "risque": "ÉLEVÉ"
+            },
+            {
+                "id": 19,
+                "label_reel": "SPECULATEUR",
+                "pred_classe": "SPECULATEUR",
+                "confiance": 0.78,
+                "risque": "ÉLEVÉ"
+            },
+            {
+                "id": 20,
+                "label_reel": "SPECULATEUR",
+                "pred_classe": "SPECULATEUR",
+                "confiance": 0.78,
+                "risque": "ÉLEVÉ"
+            },
+            {
+                "id": 21,
+                "label_reel": "ACCAPAREMENT",
+                "pred_classe": "ACCAPAREMENT/COMPLEXE",
+                "confiance": 0.82,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 22,
+                "label_reel": "ACCAPAREMENT",
+                "pred_classe": "ACCAPAREMENT/COMPLEXE",
+                "confiance": 0.82,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 23,
+                "label_reel": "ACCAPAREMENT",
+                "pred_classe": "ACCAPAREMENT/COMPLEXE",
+                "confiance": 0.82,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 24,
+                "label_reel": "ACCAPAREMENT",
+                "pred_classe": "ACCAPAREMENT/COMPLEXE",
+                "confiance": 0.82,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 25,
+                "label_reel": "ACCAPAREMENT",
+                "pred_classe": "ACCAPAREMENT/COMPLEXE",
+                "confiance": 0.82,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 26,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 27,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 28,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 29,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 30,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 31,
+                "label_reel": "FRAUDE",
+                "pred_classe": "FRAUDE",
+                "confiance": 0.92,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 32,
+                "label_reel": "FRAUDE",
+                "pred_classe": "FRAUDE",
+                "confiance": 0.92,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 33,
+                "label_reel": "FRAUDE",
+                "pred_classe": "FRAUDE",
+                "confiance": 0.92,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 34,
+                "label_reel": "FRAUDE",
+                "pred_classe": "FRAUDE",
+                "confiance": 0.92,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 35,
+                "label_reel": "FRAUDE",
+                "pred_classe": "FRAUDE",
+                "confiance": 0.92,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 36,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 37,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 38,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 39,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 40,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 41,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 42,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 43,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 44,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 45,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 46,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 47,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 48,
+                "label_reel": "STANDARD",
+                "pred_classe": "STANDARD",
+                "confiance": 0.8,
+                "risque": "FAIBLE"
+            },
+            {
+                "id": 49,
+                "label_reel": "FRAUDE",
+                "pred_classe": "FRAUDE",
+                "confiance": 0.92,
+                "risque": "CRITIQUE"
+            },
+            {
+                "id": 50,
+                "label_reel": "FRAUDE",
+                "pred_classe": "FRAUDE",
+                "confiance": 0.92,
+                "risque": "CRITIQUE"
+            }
+        ],
+        "problog": {
+            "prete_nom(abdou,sara)": 0.8,
+            "prete_nom(amandine,abdou)": 0.0,
+            "prete_nom_adresse(abdou,sara)": 0.7,
+            "prete_nom_adresse(amandine,olivier)": 0.7,
+            "prete_nom_confirme(abdou,sara)": 0.85,
+            "speculateur(marie)": 0.7,
+            "speculateur(laurent)": 0.7,
+            "accapareur_urbain(abdou)": 0.65,
+            "conflit_interet_prob(marie)": 0.6,
+            "conflit_interet_prob(laurent)": 0.6,
+            "conflit_indirect(nicolas,amandine)": 0.0,
+            "reseau_circulaire_prob(abdou,sara,olivier)": 0.75,
+            "fraude_composite_prob(abdou)": 0.9
+        },
+        "prolog": [
+            {
+                "regle": "A1-accapareur_urbain",
+                "personne": "abdou",
+                "message": "Accaparement urbain : possession de 4 parcelles urbaines ou plus"
+            },
+            {
+                "regle": "A2-multiproprietaire_urbain",
+                "personne": "abdou",
+                "message": "Multipropriété urbaine significative : seuil d alerte atteint (3+)"
+            },
+            {
+                "regle": "A4-contrainte_ci2",
+                "personne": "abdou",
+                "message": "VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen"
+            },
+            {
+                "regle": "B1-revente_rapide",
+                "personne": "marie",
+                "message": "Revente rapide détectée : délai de revente anormalement court"
+            },
+            {
+                "regle": "B1-revente_rapide",
+                "personne": "laurent",
+                "message": "Revente rapide détectée : délai de revente anormalement court"
+            },
+            {
+                "regle": "B2-plus_value_anormale",
+                "personne": "marie",
+                "message": "Plus-value anormale relevée : écart de prix suspect entre achat et revente"
+            },
+            {
+                "regle": "B2-plus_value_anormale",
+                "personne": "laurent",
+                "message": "Plus-value anormale relevée : écart de prix suspect entre achat et revente"
+            },
+            {
+                "regle": "B3-speculateur",
+                "personne": "marie",
+                "message": "Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée"
+            },
+            {
+                "regle": "B3-speculateur",
+                "personne": "laurent",
+                "message": "Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée"
+            },
+            {
+                "regle": "C1-conflit_interet",
+                "personne": "marie",
+                "message": "Conflit d intérêt direct : agent public instructeur ET bénéficiaire"
+            },
+            {
+                "regle": "C1-conflit_interet",
+                "personne": "laurent",
+                "message": "Conflit d intérêt direct : agent public instructeur ET bénéficiaire"
+            },
+            {
+                "regle": "C2-auto_attribution",
+                "personne": "marie",
+                "message": "VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané"
+            },
+            {
+                "regle": "C2-auto_attribution",
+                "personne": "laurent",
+                "message": "VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané"
+            },
+            {
+                "regle": "C3-conflit_familial",
+                "personne": "marie",
+                "message": "Conflit d intérêt familial : agent traitant un dossier lié à sa famille"
+            },
+            {
+                "regle": "D1-pretenom_telephone",
+                "personne": "abdou",
+                "message": "Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts"
+            },
+            {
+                "regle": "D1-pretenom_telephone",
+                "personne": "sara",
+                "message": "Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts"
+            },
+            {
+                "regle": "D2-pretenom_adresse",
+                "personne": "abdou",
+                "message": "Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts"
+            },
+            {
+                "regle": "D2-pretenom_adresse",
+                "personne": "sara",
+                "message": "Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts"
+            },
+            {
+                "regle": "D2-pretenom_adresse",
+                "personne": "amandine",
+                "message": "Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts"
+            },
+            {
+                "regle": "D2-pretenom_adresse",
+                "personne": "olivier",
+                "message": "Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts"
+            },
+            {
+                "regle": "D3-pretenom_iban",
+                "personne": "abdou",
+                "message": "Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs"
+            },
+            {
+                "regle": "D3-pretenom_iban",
+                "personne": "sara",
+                "message": "Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs"
+            },
+            {
+                "regle": "D4-reseau_circulaire",
+                "personne": "abdou",
+                "message": "Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur"
+            },
+            {
+                "regle": "D4-reseau_circulaire",
+                "personne": "sara",
+                "message": "Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur"
+            },
+            {
+                "regle": "D4-reseau_circulaire",
+                "personne": "olivier",
+                "message": "Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur"
+            },
+            {
+                "regle": "D5-fraude_composite",
+                "personne": "abdou",
+                "message": "Fraude composite : accaparement urbain couplé à un réseau de prête-noms"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "abdou",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "abdou",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "abdou",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "abdou",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "abdou",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "sara",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "sara",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "olivier",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "marie",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "marie",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "marie",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "marie",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "laurent",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "laurent",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            },
+            {
+                "regle": "SYN-suspect",
+                "personne": "laurent",
+                "message": "ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée"
+            }
+        ]
+    }
+}

@@ -1,0 +1,79 @@
+============================================================
+  LANDGUARD AI — RAPPORT D'EXÉCUTION
+  Généré le : 2026-06-18 13:58:53
+============================================================
+
+── RÉSULTATS NEURONAUX (PyTorch) ──
+
+  Dossier #  1 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+  Dossier #  2 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+  Dossier #  3 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+  Dossier #  4 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+  Dossier #  5 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+  Dossier #  6 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+  Dossier #  7 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+  Dossier #  8 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+  Dossier #  9 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+  Dossier # 10 | Réel: STANDARD     | Prédit: STANDARD               | Confiance: 80.00% | Risque: FAIBLE
+
+  (... 50 dossiers au total ...)
+
+── RÉSULTATS PROBLOG ──
+
+  fraude_composite_prob(abdou)                  : 0.9000  [CRITIQUE]
+  prete_nom_confirme(abdou,sara)                : 0.8500  [CRITIQUE]
+  prete_nom(abdou,sara)                         : 0.8000  [CRITIQUE]
+  reseau_circulaire_prob(abdou,sara,olivier)    : 0.7500  [ÉLEVÉ]
+  prete_nom_adresse(abdou,sara)                 : 0.7000  [ÉLEVÉ]
+  prete_nom_adresse(amandine,olivier)           : 0.7000  [ÉLEVÉ]
+  speculateur(marie)                            : 0.7000  [ÉLEVÉ]
+  speculateur(laurent)                          : 0.7000  [ÉLEVÉ]
+  accapareur_urbain(abdou)                      : 0.6500  [ÉLEVÉ]
+  conflit_interet_prob(marie)                   : 0.6000  [ÉLEVÉ]
+  conflit_interet_prob(laurent)                 : 0.6000  [ÉLEVÉ]
+  prete_nom(amandine,abdou)                     : 0.0000  [FAIBLE]
+  conflit_indirect(nicolas,amandine)            : 0.0000  [FAIBLE]
+
+── ALERTES PROLOG (symboliques) ──
+
+  [A1-accapareur_urbain] abdou : Accaparement urbain : possession de 4 parcelles urbaines ou plus
+  [A2-multiproprietaire_urbain] abdou : Multipropriété urbaine significative : seuil d alerte atteint (3+)
+  [A4-contrainte_ci2] abdou : VIOLATION CI-2 : plus de 3 parcelles urbaines détenues par un citoyen
+  [B1-revente_rapide] marie : Revente rapide détectée : délai de revente anormalement court
+  [B1-revente_rapide] laurent : Revente rapide détectée : délai de revente anormalement court
+  [B2-plus_value_anormale] marie : Plus-value anormale relevée : écart de prix suspect entre achat et revente
+  [B2-plus_value_anormale] laurent : Plus-value anormale relevée : écart de prix suspect entre achat et revente
+  [B3-speculateur] marie : Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+  [B3-speculateur] laurent : Profil spéculatif confirmé : revente rapide couplée à une plus-value élevée
+  [C1-conflit_interet] marie : Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+  [C1-conflit_interet] laurent : Conflit d intérêt direct : agent public instructeur ET bénéficiaire
+  [C2-auto_attribution] marie : VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+  [C2-auto_attribution] laurent : VIOLATION CI-1 : auto-attribution détectée — agent instructeur et bénéficiaire simultané
+  [C3-conflit_familial] marie : Conflit d intérêt familial : agent traitant un dossier lié à sa famille
+  [D1-pretenom_telephone] abdou : Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+  [D1-pretenom_telephone] sara : Suspicion prête-nom : numéro de téléphone partagé entre deux acheteurs distincts
+  [D2-pretenom_adresse] abdou : Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+  [D2-pretenom_adresse] sara : Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+  [D2-pretenom_adresse] amandine : Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+  [D2-pretenom_adresse] olivier : Suspicion prête-nom : adresse domiciliaire partagée entre deux acheteurs distincts
+  [D3-pretenom_iban] abdou : Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+  [D3-pretenom_iban] sara : Suspicion prête-nom : compte bancaire IBAN partagé entre deux acteurs
+  [D4-reseau_circulaire] abdou : Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+  [D4-reseau_circulaire] sara : Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+  [D4-reseau_circulaire] olivier : Réseau transactionnel circulaire détecté : cycle de ventes revenant au même acteur
+  [D5-fraude_composite] abdou : Fraude composite : accaparement urbain couplé à un réseau de prête-noms
+  [SYN-suspect] abdou : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] abdou : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] abdou : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] abdou : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] abdou : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] sara : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] sara : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] olivier : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] marie : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] marie : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] marie : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] marie : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] laurent : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] laurent : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée
+  [SYN-suspect] laurent : ALERTE : Personne identifiée comme suspecte — au moins une règle de fraude activée

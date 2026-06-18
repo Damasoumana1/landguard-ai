@@ -1,0 +1,56 @@
+@startuml LandGuard_TBox
+
+!theme cerulean-outline
+title Hiérarchie des Concepts (TBox) — LandGuard AI\n(Logique de Description ALCINO)
+
+skinparam class {
+    BackgroundColor<<Concept>> White
+    BorderColor<<Concept>> #004D80
+}
+
+package "Acteurs" {
+    class Acteur <<Concept>>
+    class Citoyen <<Concept>>
+    class AgentPublic
+    class Promoteur
+    class Notaire
+
+    Acteur <|-- Citoyen
+    Acteur <|-- AgentPublic
+    Acteur <|-- Promoteur
+    Acteur <|-- Notaire
+}
+
+package "Patrimoine" {
+    class Parcelle
+    class ParcelleUrbaine
+    class ParcelleRurale
+
+    Parcelle <|-- ParcelleUrbaine
+    Parcelle <|-- ParcelleRurale
+}
+
+package "Procédures" {
+    class Dossier
+    class DossierActif
+    class DossierSuspect
+
+    Dossier <|-- DossierActif
+    Dossier <|-- DossierSuspect
+}
+
+package "Axiomes Critiques" <<Cloud>> {
+    note "AX1: AccapareurUrbain ≡ Citoyen ⊓ (≥4 possede.ParcelleUrbaine)" as AX1
+    note "AX3: ConflitInteret ⊑ AgentPublic ⊓ ∃traite.Dossier ⊓ ∃beneficiaire.Affectation" as AX3
+    note "AX5: ReseauCirculaire ⊑ ∃vendA.(∃vendA⁻.Self)" as AX5
+}
+
+Citoyen "1" -- "*" ParcelleUrbaine : possede
+AgentPublic "1" -- "*" Dossier : traite
+Notaire "1" -- "*" Dossier : traite
+
+AX1 ..[#red] Citoyen : "Contrainte"
+AX3 .. AgentPublic
+AX5 .. Acteur
+
+@enduml

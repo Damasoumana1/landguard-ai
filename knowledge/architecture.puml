@@ -1,0 +1,44 @@
+@startuml LandGuard_Architecture
+
+!theme cerulean-outline
+skinparam componentStyle rectangle
+
+title Architecture Hybride LandGuard AI (Neuro-Symbolique)
+
+package "Couche de Données" {
+    [CSV Dataset] as data
+}
+
+package "Composant Neural (Perception)" {
+    [PyTorch FraudClassifier] as pytorch
+    [train_and_export.py] as trainer
+}
+
+package "Moteur Symbolique (Raisonnement)" {
+    component "SWI-Prolog Engine" as prolog {
+        [rules.pl] as rules
+        [facts.pl] as facts
+        [knowledge_base.pl] as tbox
+    }
+    [ProbLog Engine] as problog
+}
+
+package "Couche d'Intégration & XAI" {
+    [DeepProbLog Bridge] as bridge
+    [explainability.pl] as xai
+    [main.py] as main
+}
+
+data --> trainer : apprentissage
+trainer --> pytorch : poids (.pth)
+pytorch --> bridge : prédictions (nn_pred)
+
+tbox --> prolog : définition DL
+facts --> prolog : ABox
+rules --> prolog : logique métier
+
+prolog --> xai : traces logiques
+bridge --> main : résultats fusionnés
+xai --> [Rapport XAI] : texte explicatif
+
+@enduml
